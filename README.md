@@ -1,6 +1,6 @@
 # Mini Admin Dashboard
 
-This project is a technical assessment representing a minimal version of an Admin Dashboard built with modern React.
+This project is a technical assessment representing a minimal version of an Admin Dashboard built with modern React for CBN Company.
 
 ## Features Scope
 
